@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "433631211556",
+    "project_id": "parkease-fc509",
+    "storage_bucket": "parkease-fc509.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:433631211556:android:58b2459bb6efbc41b4e8b1",
+        "android_client_info": {
+          "package_name": "com.example.park_ease"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVrcbkECqVDwlBNTai35vniVdxbLKPKws"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
